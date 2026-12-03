@@ -1,0 +1,15 @@
+{
+  "name": "manifestum-novi-populi-bot",
+  "version": "1.0.0",
+  "description": "Telegram Mini App: тестирование с админ-панелью и рейтингом",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node tools/e2e_test.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "express": "^4.19.2"
+  }
+}
